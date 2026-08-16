@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipping RPA — Excel Feed Sheet (Sample)</title></head>
+<body style="margin:0;background:#f4f6f9;font-family:'Segoe UI',Arial,sans-serif">
+<!-- SANITIZED SAMPLE — illustrates the Excel-driven feed sheet + status write-back using dummy data. -->
+<div style="max-width:900px;margin:24px auto;background:#fff;box-shadow:0 4px 24px rgba(0,0,0,.08);border-radius:6px;overflow:hidden">
+  <div style="background:#1e6b3a;color:#fff;padding:14px 20px;font-weight:700">
+    Shipping Data Entry — Feed Sheet <span style="font-weight:400;font-size:12px;opacity:.85">· sample / dummy data</span>
+  </div>
+  <div style="padding:0">
+    <table style="width:100%;border-collapse:collapse;font-size:13px">
+      <thead>
+        <tr style="background:#eef2f7;color:#333;text-align:left">
+          <th style="padding:9px 12px;border:1px solid #e2e8f0">#</th>
+          <th style="padding:9px 12px;border:1px solid #e2e8f0">Importer</th>
+          <th style="padding:9px 12px;border:1px solid #e2e8f0">B/L No</th>
+          <th style="padding:9px 12px;border:1px solid #e2e8f0">GD Number</th>
+          <th style="padding:9px 12px;border:1px solid #e2e8f0">LC Number</th>
+          <th style="padding:9px 12px;border:1px solid #e2e8f0">Status (auto)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:9px 12px;border:1px solid #eef2f7">1</td><td style="padding:9px 12px;border:1px solid #eef2f7">Sample Importer A</td><td style="padding:9px 12px;border:1px solid #eef2f7">BL-00012</td><td style="padding:9px 12px;border:1px solid #eef2f7">KAPW-HC-100001-2026</td><td style="padding:9px 12px;border:1px solid #eef2f7">LC-0001</td><td style="padding:9px 12px;border:1px solid #eef2f7;background:#e6f6ec;color:#15803d;font-weight:700">Done</td></tr>
+        <tr><td style="padding:9px 12px;border:1px solid #eef2f7">2</td><td style="padding:9px 12px;border:1px solid #eef2f7">Sample Importer B</td><td style="padding:9px 12px;border:1px solid #eef2f7">BL-00013</td><td style="padding:9px 12px;border:1px solid #eef2f7">KAPW-HC-100002-2026</td><td style="padding:9px 12px;border:1px solid #eef2f7">LC-0002</td><td style="padding:9px 12px;border:1px solid #eef2f7;background:#e6f6ec;color:#15803d;font-weight:700">Done</td></tr>
+        <tr><td style="padding:9px 12px;border:1px solid #eef2f7">3</td><td style="padding:9px 12px;border:1px solid #eef2f7">Sample Importer C</td><td style="padding:9px 12px;border:1px solid #eef2f7">BL-00014</td><td style="padding:9px 12px;border:1px solid #eef2f7">KAPW-HC-100003-2026</td><td style="padding:9px 12px;border:1px solid #eef2f7">LC-0003</td><td style="padding:9px 12px;border:1px solid #eef2f7;background:#fff7e6;color:#b7791f;font-weight:700">Processing…</td></tr>
+        <tr><td style="padding:9px 12px;border:1px solid #eef2f7">4</td><td style="padding:9px 12px;border:1px solid #eef2f7">Sample Importer D</td><td style="padding:9px 12px;border:1px solid #eef2f7">BL-00015</td><td style="padding:9px 12px;border:1px solid #eef2f7">KAPW-HC-100004-2026</td><td style="padding:9px 12px;border:1px solid #eef2f7">LC-0004</td><td style="padding:9px 12px;border:1px solid #eef2f7;color:#64748b"> — pending — </td></tr>
+        <tr><td style="padding:9px 12px;border:1px solid #eef2f7">5</td><td style="padding:9px 12px;border:1px solid #eef2f7">Sample Importer E</td><td style="padding:9px 12px;border:1px solid #eef2f7">BL-00016</td><td style="padding:9px 12px;border:1px solid #eef2f7">KAPW-HC-100005-2026</td><td style="padding:9px 12px;border:1px solid #eef2f7">LC-0005</td><td style="padding:9px 12px;border:1px solid #eef2f7;background:#fdeaea;color:#b91c1c;font-weight:700">Importer not found</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div style="padding:12px 20px;font-size:12px;color:#888;background:#fafbfc;border-top:1px solid #eef2f7">
+    The automation reads pending rows, enters each record into the billing portal, verifies the field, and writes a status back to this column
+    ("Done" / "Processing" / "Importer not found"). <b>Sanitized sample — all names and numbers are dummy placeholders.</b>
+  </div>
+</div></body></html>

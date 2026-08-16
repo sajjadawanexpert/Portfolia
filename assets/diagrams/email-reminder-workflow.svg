@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Automated Client Reminder Draft Generator workflow">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#0b3d63;stroke-width:1.5}.acc{fill:#0b3d63}
+      .l{fill:#1e293b;font-size:13.5px}.cap{fill:#64748b;font-size:12px}.lw{fill:#fff;font-size:13.5px;font-weight:700}
+      .flow{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="198" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="24" y="34" fill="#0b3d63" font-weight="700" font-size="16">Automated Client Reminder Draft Generator — pipeline</text>
+  <g>
+    <rect x="20"  y="70" width="204" height="72" rx="10" class="box"/><circle cx="42" cy="92" r="12" fill="#c9a227"/><text x="42" y="96" text-anchor="middle" class="lw">1</text><text x="62" y="100" class="l">Excel data</text><text x="62" y="118" class="cap">read by column name</text>
+    <rect x="264" y="70" width="204" height="72" rx="10" class="box"/><circle cx="286" cy="92" r="12" fill="#c9a227"/><text x="286" y="96" text-anchor="middle" class="lw">2</text><text x="306" y="100" class="l">Eligibility check</text><text x="306" y="118" class="cap">pending / received / due</text>
+    <rect x="508" y="70" width="204" height="72" rx="10" class="box"/><circle cx="530" cy="92" r="12" fill="#c9a227"/><text x="530" y="96" text-anchor="middle" class="lw">3</text><text x="550" y="100" class="l">Build branded HTML</text><text x="550" y="118" class="cap">per client</text>
+    <rect x="752" y="70" width="204" height="72" rx="10" class="box"/><circle cx="774" cy="92" r="12" fill="#c9a227"/><text x="774" y="96" text-anchor="middle" class="lw">4</text><text x="794" y="100" class="l">Gmail API</text><text x="794" y="118" class="cap">compose scope only</text>
+    <rect x="996" y="70" width="184" height="72" rx="10" class="acc"/><circle cx="1018" cy="92" r="12" fill="#c9a227"/><text x="1018" y="96" text-anchor="middle" fill="#0b3d63" font-weight="700">5</text><text x="1038" y="100" class="lw">Draft created</text><text x="1038" y="118" fill="#8fd0ff" font-size="12">human reviews &amp; sends</text>
+  </g>
+  <path class="flow" d="M224 106 L260 106"/><path class="flow" d="M468 106 L504 106"/><path class="flow" d="M712 106 L748 106"/><path class="flow" d="M956 106 L992 106"/>
+  <text x="24" y="178" class="cap">Least-privilege access (drafts only) · the system never sends automatically — every message is reviewed by a person before sending.</text>
+</svg>

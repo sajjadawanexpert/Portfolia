@@ -1,0 +1,114 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Document Cross-Verification — Sample Output</title></head>
+<body style="margin:0;background:#eef1f5;font-family:Segoe UI,Arial,sans-serif">
+<!-- SANITIZED SAMPLE OUTPUT — reproduces the tool's real report layout using dummy data only. -->
+<div style="max-width:820px;margin:24px auto;background:#fff;box-shadow:0 4px 24px rgba(0,0,0,.08)">
+  <div style="background:#1F2A44;color:#fff;padding:18px 22px">
+    <div style="font-size:13px;letter-spacing:1px;color:#C9A227">AUTOMATED CUSTOMS DOCUMENT CHECK · SAMPLE (DUMMY DATA)</div>
+    <div style="font-size:20px;font-weight:700;margin-top:2px">Document Cross-Verification Report</div>
+  </div>
+  <div style="padding:16px 22px;background:#F4F6F9;border-bottom:3px solid #C9A227">
+    <div><b>Shipment Set:</b> SAMPLE_CONSIGNMENT_01</div>
+    <div><b>Documents checked:</b> Commercial Invoice, Bill of Lading, Sales Contract, Letter of Credit</div>
+    <div style="margin-top:8px">
+      <span style="background:#C0392B;color:#fff;padding:5px 14px;border-radius:14px;font-weight:700">DISCREPANCY FOUND</span>
+      <span style="margin-left:10px;color:#C0392B;font-weight:700">● 3 mismatch</span>
+      <span style="margin-left:8px;color:#B7950B;font-weight:700">● 0 warning</span>
+      <span style="margin-left:8px;color:#1E8449;font-weight:700">● 12 match</span>
+    </div>
+  </div>
+  <div style="padding:6px 22px 22px">
+    <table style="width:100%;border-collapse:collapse;font-size:14px" cellpadding="9">
+      <thead>
+        <tr style="background:#C9A227;color:#fff;text-align:left">
+          <th>Field</th><th style="text-align:center">Result</th><th>Detail</th><th>Values compared</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="font-weight:600">LC Number</td>
+          <td style="text-align:center"><span style="background:#C0392B;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MISMATCH</span></td>
+          <td>LC Number does not match across documents (similarity 86%).</td>
+          <td style="font-size:12px;color:#555">Invoice: LC-0001 &nbsp;|&nbsp; Letter of Credit: LC-0002</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Total Amount</td>
+          <td style="text-align:center"><span style="background:#C0392B;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MISMATCH</span></td>
+          <td>Difference of 1.0% exceeds the allowed tolerance (0.5%).</td>
+          <td style="font-size:12px;color:#555">Invoice: 5,250,000 &nbsp;|&nbsp; Sales Contract: 5,250,000 &nbsp;|&nbsp; Letter of Credit: 5,200,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">LC Coverage</td>
+          <td style="text-align:center"><span style="background:#C0392B;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MISMATCH</span></td>
+          <td>Invoice value exceeds LC amount — possible over-drawing risk.</td>
+          <td style="font-size:12px;color:#555">Invoice: 5,250,000 &nbsp;|&nbsp; Letter of Credit: 5,200,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Importer / Consignee</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Consignee matches across all documents (fuzzy name match).</td>
+          <td style="font-size:12px;color:#555">Invoice: Sample Importer Pvt Ltd &nbsp;|&nbsp; B/L: Sample Importer Private Limited &nbsp;|&nbsp; Contract / LC: Sample Importer Pvt Ltd</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Exporter / Beneficiary</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Beneficiary matches across all documents.</td>
+          <td style="font-size:12px;color:#555">Sample Exporter Sdn Bhd (all documents)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">B/L Number</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>B/L Number matches.</td>
+          <td style="font-size:12px;color:#555">Invoice: BL-00012 &nbsp;|&nbsp; Bill of Lading: BL-00012</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">HS / PCT Code</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>HS / PCT Code matches across documents.</td>
+          <td style="font-size:12px;color:#555">1511.9020 (all documents)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Goods Description</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Description matches within similarity threshold.</td>
+          <td style="font-size:12px;color:#555">RBD Palm Olein in bulk (all documents)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Country of Origin</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Country of Origin matches.</td>
+          <td style="font-size:12px;color:#555">Sample Origin Country (all documents)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Incoterms / Currency</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Incoterms and currency consistent.</td>
+          <td style="font-size:12px;color:#555">CFR · USD (all documents)</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Quantity (MT)</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Within quantity tolerance (5.0%).</td>
+          <td style="font-size:12px;color:#555">Invoice: 5,000 &nbsp;|&nbsp; B/L: 5,075 &nbsp;|&nbsp; Contract / LC: 5,000</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Net Weight (MT)</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Within weight tolerance (2.0%).</td>
+          <td style="font-size:12px;color:#555">Invoice: 5,000 &nbsp;|&nbsp; B/L: 5,075</td>
+        </tr>
+        <tr>
+          <td style="font-weight:600">Unit Price</td>
+          <td style="text-align:center"><span style="background:#1E8449;color:#fff;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700">MATCH</span></td>
+          <td>Within unit-price tolerance (0.5%).</td>
+          <td style="font-size:12px;color:#555">1,050 (all documents)</td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="margin-top:14px;font-size:12px;color:#888">
+      Automated check — the final decision remains with the clearing agent. Tolerances are configurable per commodity.
+      <br><b>Note:</b> This is a sanitized sample using dummy data to illustrate the report format. No real shipment data is shown.
+    </div>
+  </div>
+</div></body></html>

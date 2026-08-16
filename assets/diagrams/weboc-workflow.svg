@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 340" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="WeBOC Documents and CPR Downloader workflow">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+    <style>
+      .bg{fill:#f8fafc;stroke:#e2e8f0;stroke-width:1}
+      .box{fill:#ffffff;stroke:#0b3d63;stroke-width:1.5;rx:10}
+      .acc{fill:#0b3d63;stroke:#0b3d63}
+      .t{fill:#0b3d63;font-weight:700}
+      .l{fill:#1e293b;font-size:13px}
+      .lw{fill:#ffffff;font-size:13px}
+      .n{fill:#c9a227}
+      .flow{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+      .cap{fill:#64748b;font-size:12px}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1178" height="338" rx="14" class="bg"/>
+  <text x="30" y="34" class="t" font-size="16">WeBOC Documents &amp; CPR Downloader — pipeline</text>
+
+  <!-- Top row -->
+  <g>
+    <rect x="30" y="66" width="250" height="66" rx="10" class="box"/>
+    <circle cx="52" cy="88" r="12" class="n"/><text x="52" y="92" text-anchor="middle" class="lw" font-weight="700">1</text>
+    <text x="72" y="96" class="l">Read Excel master</text><text x="72" y="114" class="cap">(safe read-only copy)</text>
+
+    <rect x="320" y="66" width="250" height="66" rx="10" class="box"/>
+    <circle cx="342" cy="88" r="12" class="n"/><text x="342" y="92" text-anchor="middle" class="lw" font-weight="700">2</text>
+    <text x="362" y="96" class="l">Authenticate / session</text><text x="362" y="114" class="cap">Selenium + Firefox</text>
+
+    <rect x="610" y="66" width="250" height="66" rx="10" class="box"/>
+    <circle cx="632" cy="88" r="12" class="n"/><text x="632" y="92" text-anchor="middle" class="lw" font-weight="700">3</text>
+    <text x="652" y="96" class="l">Filter GDs by</text><text x="652" y="114" class="cap">duty-paid date</text>
+
+    <rect x="900" y="66" width="250" height="66" rx="10" class="box"/>
+    <circle cx="922" cy="88" r="12" class="n"/><text x="922" y="92" text-anchor="middle" class="lw" font-weight="700">4</text>
+    <text x="942" y="96" class="l">Export GD copy</text><text x="942" y="114" class="cap">print engine → PDF</text>
+  </g>
+
+  <!-- Bottom row (right to left) -->
+  <g>
+    <rect x="900" y="210" width="250" height="66" rx="10" class="box"/>
+    <circle cx="922" cy="232" r="12" class="n"/><text x="922" y="236" text-anchor="middle" class="lw" font-weight="700">5</text>
+    <text x="942" y="240" class="l">Download CPR challans</text><text x="942" y="258" class="cap">COC / ETO / duty-paid</text>
+
+    <rect x="610" y="210" width="250" height="66" rx="10" class="box"/>
+    <circle cx="632" cy="232" r="12" class="n"/><text x="632" y="236" text-anchor="middle" class="lw" font-weight="700">6</text>
+    <text x="652" y="240" class="l">Hash unique key</text><text x="652" y="258" class="cap">per document</text>
+
+    <rect x="320" y="210" width="250" height="66" rx="10" class="acc"/>
+    <circle cx="342" cy="232" r="12" fill="#c9a227"/><text x="342" y="236" text-anchor="middle" fill="#0b3d63" font-weight="700">7</text>
+    <text x="362" y="240" class="lw" font-weight="700">SQLite state store</text><text x="362" y="258" fill="#8fd0ff" font-size="12">DONE keys are skipped</text>
+
+    <rect x="30" y="210" width="250" height="66" rx="10" class="box"/>
+    <circle cx="52" cy="232" r="12" class="n"/><text x="52" y="236" text-anchor="middle" class="lw" font-weight="700">8</text>
+    <text x="72" y="240" class="l">Foldered output</text><text x="72" y="258" class="cap">Year / Month / Vessel / Client</text>
+  </g>
+
+  <!-- Flow arrows -->
+  <path class="flow" d="M280 99 L316 99"/>
+  <path class="flow" d="M570 99 L606 99"/>
+  <path class="flow" d="M860 99 L896 99"/>
+  <path class="flow" d="M1025 132 L1025 206"/>
+  <path class="flow" d="M896 243 L864 243"/>
+  <path class="flow" d="M606 243 L574 243"/>
+  <path class="flow" d="M316 243 L284 243"/>
+
+  <!-- resume annotation -->
+  <text x="30" y="312" class="cap">↻ Interrupted runs resume from the last completed key · auto-retry &amp; re-login on connection loss · duplicates prevented by unique key.</text>
+</svg>

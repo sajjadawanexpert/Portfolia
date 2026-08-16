@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 200" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="AI Document Cross-Verification workflow">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#64748b"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#0b3d63;stroke-width:1.5}.acc{fill:#0b3d63}
+      .l{fill:#1e293b;font-size:13.5px}.cap{fill:#64748b;font-size:12px}.lw{fill:#fff;font-size:13.5px;font-weight:700}
+      .flow{stroke:#64748b;stroke-width:1.6;fill:none;marker-end:url(#ar)}
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1298" height="198" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="24" y="34" fill="#0b3d63" font-weight="700" font-size="16">AI Customs Document Cross-Verification — pipeline</text>
+  <!-- boxes -->
+  <g>
+    <rect x="15"   y="70" width="190" height="72" rx="10" class="box"/><circle cx="37" cy="92" r="12" fill="#c9a227"/><text x="37" y="96" text-anchor="middle" class="lw">1</text><text x="57" y="100" class="l">Shipment folder</text><text x="57" y="118" class="cap">Invoice · B/L · Contract · LC</text>
+    <rect x="230"  y="70" width="190" height="72" rx="10" class="box"/><circle cx="252" cy="92" r="12" fill="#c9a227"/><text x="252" y="96" text-anchor="middle" class="lw">2</text><text x="272" y="100" class="l">PDF text extraction</text><text x="272" y="118" class="cap">PyMuPDF</text>
+    <rect x="445"  y="70" width="190" height="72" rx="10" class="acc"/><circle cx="467" cy="92" r="12" fill="#c9a227"/><text x="467" y="96" text-anchor="middle" fill="#0b3d63" font-weight="700">3</text><text x="487" y="100" class="lw">AI field extraction</text><text x="487" y="118" fill="#8fd0ff" font-size="12">Google Gemini</text>
+    <rect x="660"  y="70" width="190" height="72" rx="10" class="box"/><circle cx="682" cy="92" r="12" fill="#c9a227"/><text x="682" y="96" text-anchor="middle" class="lw">4</text><text x="702" y="100" class="l">Cross-check</text><text x="702" y="118" class="cap">configurable tolerances</text>
+    <rect x="875"  y="70" width="190" height="72" rx="10" class="box"/><circle cx="897" cy="92" r="12" fill="#c9a227"/><text x="897" y="96" text-anchor="middle" class="lw">5</text><text x="917" y="100" class="l">Discrepancy check</text><text x="917" y="118" class="cap">match / warn / mismatch</text>
+    <rect x="1090" y="70" width="190" height="72" rx="10" class="box"/><circle cx="1112" cy="92" r="12" fill="#c9a227"/><text x="1112" y="96" text-anchor="middle" class="lw">6</text><text x="1132" y="100" class="l">HTML + Excel report</text><text x="1132" y="118" class="cap">optional email</text>
+  </g>
+  <path class="flow" d="M205 106 L226 106"/><path class="flow" d="M420 106 L441 106"/><path class="flow" d="M635 106 L656 106"/><path class="flow" d="M850 106 L871 106"/><path class="flow" d="M1065 106 L1086 106"/>
+  <text x="24" y="178" class="cap">Missing fields are reported as “unavailable” — no values are fabricated. Final decision remains with the clearing agent.</text>
+</svg>

@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sajjad Pervez Awan — Business Automation Engineer</title>
+  <meta name="description" content="Business automation engineer building Python automation, Excel/RPA data entry, Selenium browser automation, web scraping, SQLite-backed reporting and AI document processing for a live customs-clearing and freight operation.">
+  <meta name="keywords" content="Business Automation Engineer, Python Automation, Excel Automation, Selenium, Browser Automation, RPA, Web Scraping, Data Extraction, Automated Reporting, Business Process Automation, SQLite, AI Document Processing">
+  <meta name="author" content="Sajjad Pervez Awan">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Sajjad Pervez Awan — Business Automation Engineer">
+  <meta property="og:description" content="Python automation for a live customs & freight operation: browser automation, document reconciliation, web scraping, and SQLite-backed reporting. Real systems, sanitized samples.">
+  <meta property="og:locale" content="en">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230b3d63'/%3E%3Cpath d='M6 15l4-6 3 4 2-3 3 5' stroke='%23c9a227' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="#top"><span class="dot"></span> Sajjad&nbsp;P.&nbsp;Awan</a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#projects">Projects</a>
+      <a href="#stack">Stack</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" title="Toggle light / dark" aria-label="Toggle theme">☾</button>
+      <button class="icon-btn nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<a id="top"></a>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow reveal">Business Automation Engineer · Python / RPA</div>
+    <h1 class="reveal">Automation systems for a live <span class="grad">customs &amp; freight</span> operation.</h1>
+    <div class="tag reveal">
+      <span>Python</span><span>Selenium / RPA</span><span>Excel automation</span>
+      <span>Web scraping</span><span>SQLite</span><span>Automated reporting</span><span>AI document processing</span>
+    </div>
+    <p class="lead reveal">
+      I design, build and maintain the software that runs the repetitive parts of an import/customs-clearing
+      operation: Python services that drive web portals, read and reconcile trade documents, scrape public data,
+      and produce Excel and SQLite-backed reports. The six systems below are in real use — every visual on this
+      page is a sanitized sample or a labelled workflow diagram, never live data.
+    </p>
+    <div class="cta reveal">
+      <a class="btn btn-primary" href="#projects">View case studies →</a>
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+    </div>
+    <div class="hero-stats reveal">
+      <div class="stat"><b>13</b><span>automation systems in use</span></div>
+      <div class="stat"><b>6</b><span>detailed case studies</span></div>
+      <div class="stat"><b>~16k</b><span>lines of Python (featured set)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="eyebrow reveal">About</div>
+    <h2 class="section-title reveal">Automation built on real operational problems</h2>
+    <div class="about-grid" style="margin-top:26px">
+      <div class="card about-card reveal">
+        <p>My work comes from inside a working import/customs-clearing and freight operation. The same manual tasks
+        recur every day: entering shipment data into web portals, downloading government documents one at a time,
+        reconciling trade documents against each other, tracking vessels, and sending routine client reminders.</p>
+        <p>I build these into automated systems. The engineering focus is on the parts that decide whether an
+        automation is trustworthy in production: verification before anything is committed, resumable and
+        idempotent processing so an interrupted run loses nothing, safe handling of live files (work on copies),
+        and reporting/dashboards that keep a person in control.</p>
+        <p style="margin-bottom:0">Each system is packaged so non-technical staff can run it — batch launchers,
+        plain setup notes, and outputs (Excel, HTML reports, local dashboards) that fit the existing workflow.</p>
+      </div>
+      <div class="card about-card reveal">
+        <h4 style="letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-size:.8rem">Engineering focus</h4>
+        <ul class="about-list">
+          <li><span class="mk">›</span><span>End-to-end pipelines: input (Excel/portal/PDF) through to a finished report, dashboard or download.</span></li>
+          <li><span class="mk">›</span><span>Reliability: field verification, retries, resume-on-failure, and duplicate prevention.</span></li>
+          <li><span class="mk">›</span><span>State management with SQLite so long jobs are idempotent and restartable.</span></li>
+          <li><span class="mk">›</span><span>Safe data handling: source files are read via copies and never modified.</span></li>
+          <li><span class="mk">›</span><span>Least-privilege and human-in-the-loop where actions are irreversible (e.g. drafts, not auto-send).</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CAPABILITIES ================= -->
+<section class="section" id="capabilities">
+  <div class="container">
+    <div class="eyebrow reveal">Capabilities</div>
+    <h2 class="section-title reveal">What I build with</h2>
+    <p class="section-lead reveal">Techniques used across the systems below — each one is in the source code, not aspirational.</p>
+    <div class="grid cap-grid">
+      <div class="cap reveal"><div class="ic">🐍</div><h3>Python automation</h3><p>Python that coordinates files, browsers, PDFs and databases in a single process, packaged as a runnable tool.</p></div>
+      <div class="cap reveal"><div class="ic">📊</div><h3>Excel automation</h3><p>openpyxl and live Excel (COM) with an openpyxl fallback; column-name lookup, styled reports, timestamped backups.</p></div>
+      <div class="cap reveal"><div class="ic">🌐</div><h3>Browser automation (Selenium)</h3><p>Selenium + Firefox driving portals: form entry, navigation, print-to-PDF, and read-back verification of fields.</p></div>
+      <div class="cap reveal"><div class="ic">🔎</div><h3>Web scraping</h3><p>requests + BeautifulSoup and authenticated portal scraping, with explicit anti-bot detection instead of bypass.</p></div>
+      <div class="cap reveal"><div class="ic">🗂️</div><h3>Reporting &amp; dashboards</h3><p>Self-generating HTML/Excel reports and local http.server dashboards over the automation's own state.</p></div>
+      <div class="cap reveal"><div class="ic">🗃️</div><h3>SQLite &amp; state</h3><p>Schema-backed state stores (status, retry windows, unique keys) that make long jobs resumable and idempotent.</p></div>
+      <div class="cap reveal"><div class="ic">🤖</div><h3>AI document processing</h3><p>Google Gemini for field extraction from PDFs, then rule-based cross-checking with configurable tolerances.</p></div>
+      <div class="cap reveal"><div class="ic">✉️</div><h3>Email / workflow</h3><p>Gmail API (compose-scope drafts), SMTP alerts and IMAP reporting, with least-privilege access.</p></div>
+      <div class="cap reveal"><div class="ic">⚙️</div><h3>Packaging</h3><p>Batch launchers, credential validation, dry-run and self-test modes so a team can operate the tool safely.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="eyebrow reveal">Case studies</div>
+    <h2 class="section-title reveal">Six systems, in depth</h2>
+    <p class="section-lead reveal">Each includes a workflow diagram, a sanitized sample output, a sanitized excerpt of the actual source, and the real module structure. No client, shipment, credential or portal data appears anywhere.</p>
+
+    <div class="filters reveal" role="tablist" aria-label="Filter projects">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="browser">Browser automation</button>
+      <button class="filter" data-filter="scraping">Web scraping</button>
+      <button class="filter" data-filter="ai">AI / documents</button>
+      <button class="filter" data-filter="reporting">Reporting</button>
+      <button class="filter" data-filter="database">SQLite</button>
+      <button class="filter" data-filter="email">Email / workflow</button>
+    </div>
+
+    <div class="grid proj-grid">
+
+      <!-- ===== PROJECT 1: WeBOC (flagship) ===== -->
+      <article class="project card reveal" data-cats="browser scraping database reporting rpa">
+        <div class="thumb">
+          <div data-lightbox="assets/diagrams/weboc-workflow.svg" data-type="img" data-cap="WeBOC Documents & CPR Downloader — workflow illustration"><img src="assets/diagrams/weboc-workflow.svg" alt="WeBOC downloader workflow diagram" loading="lazy"></div>
+          <div class="vlabel illus"><span class="k">Workflow illustration</span> — process diagram, not a screenshot</div>
+        </div>
+        <div class="body">
+          <span class="badge-flag">★ Flagship · ~3,900 lines</span>
+          <h3>WeBOC Documents &amp; CPR Downloader</h3>
+          <p class="role">Browser automation · SQLite state machine · document export</p>
+          <p class="sum">Logs into a customs portal, exports duty-paid GD copies to PDF, and downloads each payment challan (CPR) by type. Every document is tracked in SQLite, so completed items are skipped and interrupted runs resume.</p>
+          <div class="tags">
+            <span class="tag-chip">Python</span><span class="tag-chip">Selenium</span><span class="tag-chip">Firefox</span>
+            <span class="tag-chip">SQLite</span><span class="tag-chip">openpyxl</span><span class="tag-chip">SMTP</span>
+          </div>
+          <div class="proj-actions">
+            <button class="link-btn toggle-detail" data-target="d1">View case study ▼</button>
+            <button class="link-btn" data-lightbox="assets/screenshots/weboc-dashboard-sample.html" data-type="iframe" data-cap="Download-state dashboard — sanitized sample (dummy data)">Sample output ⤢</button>
+          </div>
+          <div class="detail" id="d1">
+            <div class="detail-inner">
+              <div class="block"><h4>Business problem</h4><p>For every cleared shipment, duty-paid GD copies and several CPR challans (COC / ETO / duty-paid) must be downloaded individually from a government portal — repetitive, slow, and easy to miss an item.</p></div>
+              <div class="block"><h4>What I built</h4><p>An end-to-end downloader: it reads the master clearance sheet from a safe copy, drives the portal's report engine to export each GD copy as PDF, then navigates payment management to fetch each challan by type — with all progress in a SQLite store.</p></div>
+              <div class="block"><h4>How it works</h4>
+                <div class="diagram-wrap" data-lightbox="assets/diagrams/weboc-workflow.svg" data-type="img" data-cap="WeBOC Downloader — workflow illustration"><img src="assets/diagrams/weboc-workflow.svg" alt="WeBOC downloader workflow" loading="lazy"></div>
+                <div class="vlabel illus"><span class="k">Workflow illustration</span></div>
+              </div>
+              <div class="block"><h4>Key features</h4>
+                <ul class="feat">
+                  <li>Idempotent: each document has a unique key; completed keys are skipped on later runs</li>
+                  <li>State is authoritative — the decision to download is made from the database, not from files on disk</li>
+                  <li>Retry windows for items not yet available; auto re-login and resume on connection loss</li>
+                  <li>Output foldered by Year / Month / Vessel / Client; live dashboard + email summary</li>
+                  <li>Master workbook read from a copy and never modified</li>
+                </ul>
+              </div>
+              <div class="block"><h4>Representative source <span style="font-weight:400;color:var(--muted);font-size:.8rem">(sanitized excerpt)</span></h4>
+                <p class="code-cap">Idempotent download gate <span class="src">from weboc_docs_downloader.py</span></p>
+<pre class="code"><span class="c"># documents table — canonical_key is the DB-level duplicate guard</span>
+CREATE TABLE IF NOT EXISTS documents(
+  canonical_key   TEXT PRIMARY KEY,      <span class="c">-- unique per GD|document</span>
+  status          TEXT NOT NULL DEFAULT 'PENDING',
+  next_retry_at   REAL,                  <span class="c">-- epoch; NULL/&lt;=now =&gt; eligible</span>
+  retry_count     INTEGER DEFAULT 0
+);
+
+def may_download(key):
+    <span class="c"># State is authoritative — never the PDF/folder/filename.</span>
+    st = task_get(key)
+    if not st:                        return True,  "NEW"
+    status = st["status"]
+    if status == "DONE":              return False, "already completed"
+    if status == "PERMANENT_MISSING": return False, "not on portal — skip forever"
+    if status == "DOWNLOADING":       return False, "already claimed this run"
+    if status in ("NOT_AVAILABLE", "SKIPPED", "FAILED"):
+        nr = st.get("next_retry_at")
+        if nr and now() &lt; nr:         return False, "waiting for retry window"
+        return True, "retry due"
+    return True, "pending"</pre>
+              </div>
+              <div class="block"><h4>Module structure <span style="font-weight:400;color:var(--muted);font-size:.8rem">(real files)</span></h4>
+<pre class="mtree"><span class="d">weboc_docs_downloader.py</span>   ~3,700 lines — Selenium + print-to-PDF + orchestration
+<span class="d">state.db</span>                   <span class="n">SQLite: documents · email_batches · state_events</span>
+<span class="d">_state_backups/</span>            <span class="n">rotating integrity-checked DB backups</span>
+<span class="d">dashboard.html</span>             <span class="n">live status view with date/time filters</span>
+<span class="d">1_start_docs_downloader.bat</span> <span class="n">launcher (credentials kept in an external file)</span></pre>
+              </div>
+              <div class="block"><h4>Technologies</h4><div class="tags"><span class="tag-chip">Python</span><span class="tag-chip">Selenium 4</span><span class="tag-chip">Firefox</span><span class="tag-chip">SQLite3</span><span class="tag-chip">hashlib</span><span class="tag-chip">openpyxl</span><span class="tag-chip">smtplib</span><span class="tag-chip">http.server</span></div></div>
+              <div class="block"><h4>Result</h4><p>Automates the previously manual, per-document downloading routine into one supervised run that organizes files, tracks progress in a database, and resumes safely after interruptions.</p></div>
+              <div class="block"><h4>Visual evidence</h4>
+                <div class="evidence">
+                  <button class="link-btn" data-lightbox="assets/screenshots/weboc-dashboard-sample.html" data-type="iframe" data-cap="Download-state dashboard — sanitized sample (dummy data)">Dashboard sample ⤢</button>
+                  <button class="link-btn" data-lightbox="assets/diagrams/weboc-workflow.svg" data-type="img" data-cap="Workflow illustration">Workflow diagram ⤢</button>
+                </div>
+              </div>
+              <div class="confid"><strong>Confidentiality:</strong> the live portal, credentials, and any real GD/CPR documents (duty amounts, importer identities) are never shown. The dashboard sample uses dummy data.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 2: AI Doc Verification ===== -->
+      <article class="project card reveal" data-cats="ai reporting email">
+        <div class="thumb">
+          <div data-lightbox="assets/diagrams/ai-docverify-workflow.svg" data-type="img" data-cap="AI Document Cross-Verification — workflow illustration"><img src="assets/diagrams/ai-docverify-workflow.svg" alt="AI document verification workflow diagram" loading="lazy"></div>
+          <div class="vlabel illus"><span class="k">Workflow illustration</span> — process diagram, not a screenshot</div>
+        </div>
+        <div class="body">
+          <h3>AI Customs Document Cross-Verification</h3>
+          <p class="role">PDF extraction · Gemini · rule-based reconciliation</p>
+          <p class="sum">Reads a shipment's Invoice, B/L, Sales Contract and LC, extracts fields with Google Gemini, and cross-checks them with configurable tolerances — producing a colour-coded discrepancy report.</p>
+          <div class="tags">
+            <span class="tag-chip">Python</span><span class="tag-chip">Google Gemini</span><span class="tag-chip">PyMuPDF</span>
+            <span class="tag-chip">difflib</span><span class="tag-chip">openpyxl</span>
+          </div>
+          <div class="proj-actions">
+            <button class="link-btn toggle-detail" data-target="d2">View case study ▼</button>
+            <button class="link-btn" data-lightbox="assets/screenshots/docverify-sample-report.html" data-type="iframe" data-cap="Cross-verification report — sanitized sample (dummy data)">Sample output ⤢</button>
+          </div>
+          <div class="detail" id="d2">
+            <div class="detail-inner">
+              <div class="block"><h4>Business problem</h4><p>Before filing, an Invoice, Bill of Lading, Sales Contract and Letter of Credit must be checked against each other for mismatches in quantity, amount, unit price, parties and description — slow and error-prone on scanned PDFs.</p></div>
+              <div class="block"><h4>What I built</h4><p>A modular pipeline (reader → AI extractor → cross-checker → reporter → mailer) that turns a folder of PDFs into one discrepancy report, and can run in a watch-folder mode.</p></div>
+              <div class="block"><h4>How it works</h4>
+                <div class="diagram-wrap" data-lightbox="assets/diagrams/ai-docverify-workflow.svg" data-type="img" data-cap="AI Document Verification — workflow illustration"><img src="assets/diagrams/ai-docverify-workflow.svg" alt="AI verification workflow" loading="lazy"></div>
+                <div class="vlabel illus"><span class="k">Workflow illustration</span></div>
+              </div>
+              <div class="block"><h4>Key features</h4>
+                <ul class="feat">
+                  <li>Field extraction via Google Gemini with automatic model fallback</li>
+                  <li>Reads scanned/blurry PDFs, not only clean text</li>
+                  <li>Configurable per-commodity tolerances (quantity, weight, amount, unit price)</li>
+                  <li>Fuzzy name/description matching (abbreviation-aware) to avoid false mismatches</li>
+                  <li>Domain rule: invoice value must not exceed LC amount (over-drawing check)</li>
+                  <li>Colour-coded HTML + Excel report; self-test runs with no API key</li>
+                </ul>
+              </div>
+              <div class="block"><h4>Representative source <span style="font-weight:400;color:var(--muted);font-size:.8rem">(sanitized excerpt)</span></h4>
+                <p class="code-cap">Tolerance check + over-drawing rule <span class="src">from crosschecker.py</span></p>
+<pre class="code">def _check_num_match(docs, key, label, tol_pct, red=True):
+    <span class="c"># Compare a numeric field across documents against a % tolerance.</span>
+    nums = [(lbl, num(v)) for lbl, v in present(docs, key) if num(v) is not None]
+    if len(nums) &lt; 2:
+        return None
+    base  = nums[0][1]
+    worst = max((abs(v - base) / abs(base) * 100 for _, v in nums[1:] if base), default=0)
+    if worst &gt; tol_pct:
+        return finding(label, "RED" if red else "YELLOW",
+                       f"{label}: difference {worst:.1f}% exceeds allowed {tol_pct}%")
+    return finding(label, "GREEN", f"{label} within {tol_pct}% tolerance")
+
+<span class="c"># Special rule: invoice total must not exceed the LC amount.</span>
+allow = lc_amount * (1 + amount_pct / 100)
+if invoice_total &gt; allow:
+    add(finding("LC Coverage", "RED", "Invoice value exceeds LC — over-drawing risk"))</pre>
+              </div>
+              <div class="block"><h4>Module structure <span style="font-weight:400;color:var(--muted);font-size:.8rem">(real files)</span></h4>
+<pre class="mtree"><span class="d">docverify.py</span>      <span class="n">orchestrator (inbox → report → processed)</span>
+<span class="d">pdf_reader.py</span>     <span class="n">PyMuPDF text extraction</span>
+<span class="d">ai_extractor.py</span>   <span class="n">Gemini field extraction + model fallback</span>
+<span class="d">crosschecker.py</span>   <span class="n">tolerance + fuzzy match + domain rules</span>
+<span class="d">reporter.py</span>      <span class="n">HTML + styled Excel report (openpyxl)</span>
+<span class="d">mailer.py</span>        <span class="n">optional SMTP delivery</span>
+<span class="d">selftest.py</span>      <span class="n">runs with dummy data, no API key</span></pre>
+              </div>
+              <div class="block"><h4>Technologies</h4><div class="tags"><span class="tag-chip">Python</span><span class="tag-chip">Google Gemini API</span><span class="tag-chip">PyMuPDF</span><span class="tag-chip">difflib</span><span class="tag-chip">openpyxl</span><span class="tag-chip">smtplib</span></div></div>
+              <div class="block"><h4>Result</h4><p>Automates the previously manual line-by-line comparison of trade documents into a colour-coded report, with the final decision left to the clearing agent.</p></div>
+              <div class="block"><h4>Visual evidence</h4>
+                <div class="evidence">
+                  <button class="link-btn" data-lightbox="assets/screenshots/docverify-sample-report.html" data-type="iframe" data-cap="Cross-verification report — sanitized sample (dummy data)">Report sample ⤢</button>
+                  <button class="link-btn" data-lightbox="assets/diagrams/ai-docverify-workflow.svg" data-type="img" data-cap="Workflow illustration">Workflow diagram ⤢</button>
+                </div>
+              </div>
+              <div class="confid"><strong>Confidentiality:</strong> the AI API key and real commercial documents (prices, parties, quantities) are never exposed. The sample reproduces the tool's real format using its built-in dummy self-test data.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 3: Vessel Tracking ===== -->
+      <article class="project card reveal" data-cats="scraping database reporting">
+        <div class="thumb">
+          <div data-lightbox="assets/diagrams/vessel-workflow.svg" data-type="img" data-cap="Automated Vessel Tracking — workflow illustration"><img src="assets/diagrams/vessel-workflow.svg" alt="Vessel tracking workflow diagram" loading="lazy"></div>
+          <div class="vlabel illus"><span class="k">Workflow illustration</span> — process diagram, not a screenshot</div>
+        </div>
+        <div class="body">
+          <h3>Automated Vessel Tracking</h3>
+          <p class="role">Web scraping · SQLite history · scheduled reporting</p>
+          <p class="sum">Reads active vessels from Excel, looks each up by IMO on public sources (with a fallback), records an append-only history in SQLite, regenerates a dashboard, and emails a summary — three times a day.</p>
+          <div class="tags">
+            <span class="tag-chip">Python</span><span class="tag-chip">requests</span><span class="tag-chip">BeautifulSoup</span>
+            <span class="tag-chip">SQLite</span><span class="tag-chip">openpyxl</span>
+          </div>
+          <div class="proj-actions">
+            <button class="link-btn toggle-detail" data-target="d3">View case study ▼</button>
+            <button class="link-btn" data-lightbox="assets/screenshots/vessel-scan-report.html" data-type="iframe" data-cap="Vessel scan report — sanitized sample (fictional vessels)">Sample output ⤢</button>
+          </div>
+          <div class="detail" id="d3">
+            <div class="detail-inner">
+              <div class="block"><h4>Business problem</h4><p>Staff manually checked public vessel-tracking sites for each not-yet-arrived vessel to learn its location, status and ETA — with no history retained.</p></div>
+              <div class="block"><h4>What I built</h4><p>A system using a source-adapter pattern that reads the active vessel list from the master workbook, looks up each vessel by IMO with a fallback source, and keeps a permanent history plus a local dashboard.</p></div>
+              <div class="block"><h4>How it works</h4>
+                <div class="diagram-wrap" data-lightbox="assets/diagrams/vessel-workflow.svg" data-type="img" data-cap="Vessel Tracking — workflow illustration"><img src="assets/diagrams/vessel-workflow.svg" alt="Vessel tracking workflow" loading="lazy"></div>
+                <div class="vlabel illus"><span class="k">Workflow illustration</span></div>
+              </div>
+              <div class="block"><h4>Key features</h4>
+                <ul class="feat">
+                  <li>Source-adapter design with automatic fallback between sources</li>
+                  <li>Append-only SQLite history — snapshots are never overwritten</li>
+                  <li>Workbook read via a temporary copy; original never touched</li>
+                  <li>Self-generating dashboard + emailed summary, scheduled 3× daily</li>
+                  <li>Anti-bot pages are detected and treated as "unavailable" — never bypassed, never fabricated</li>
+                </ul>
+              </div>
+              <div class="block"><h4>Representative source <span style="font-weight:400;color:var(--muted);font-size:.8rem">(sanitized excerpt)</span></h4>
+                <p class="code-cap">Ethical fetch + honest availability <span class="src">from source_adapters/base.py</span></p>
+<pre class="code">_BLOCK_SIGNS = ("captcha", "just a moment", "access denied",
+                "unusual traffic", "cloudflare", "bot detection")
+
+def _get(self, url):
+    <span class="c"># HTTP GET that refuses to bypass anti-bot / access controls.</span>
+    resp = self.session.get(url, timeout=self.timeout)
+    if resp.status_code in (401, 403, 429):
+        raise BlockedError(f"HTTP {resp.status_code} (access controlled)")
+    low = resp.text[:8000].lower()
+    for sign in _BLOCK_SIGNS:
+        if sign in low:
+            raise BlockedError(f"anti-bot page detected ('{sign}')")
+    resp.raise_for_status()
+    return resp
+
+def recompute_availability(self):
+    <span class="c"># True only if a real field is present — missing data stays "unavailable".</span>
+    self.data_available = any(getattr(self, f) not in (None, "") for f in self._DATA_FIELDS)</pre>
+              </div>
+              <div class="block"><h4>Module structure <span style="font-weight:400;color:var(--muted);font-size:.8rem">(real files)</span></h4>
+<pre class="mtree"><span class="d">main.py</span>                    <span class="n">scan orchestration + scheduling entry</span>
+<span class="d">excel_reader.py</span>            <span class="n">active vessels from a temp copy</span>
+<span class="d">database.py</span>                <span class="n">append-only SQLite history</span>
+<span class="d">source_adapters/</span>           <span class="n">base · registry · two source adapters</span>
+<span class="d">email_reporter.py</span>          <span class="n">summary email (SSL SMTP)</span>
+<span class="d">dashboard/</span>                 <span class="n">generate.py + local server.py</span></pre>
+              </div>
+              <div class="block"><h4>Technologies</h4><div class="tags"><span class="tag-chip">Python</span><span class="tag-chip">requests</span><span class="tag-chip">BeautifulSoup4</span><span class="tag-chip">lxml</span><span class="tag-chip">SQLite3</span><span class="tag-chip">openpyxl</span><span class="tag-chip">smtplib</span></div></div>
+              <div class="block"><h4>Result</h4><p>Automates the previously manual per-vessel site checks into a scheduled scan with a permanent history and a local dashboard.</p></div>
+              <div class="block"><h4>Visual evidence</h4>
+                <div class="evidence">
+                  <button class="link-btn" data-lightbox="assets/screenshots/vessel-scan-report.html" data-type="iframe" data-cap="Vessel scan report — sanitized sample (fictional vessels)">Scan report sample ⤢</button>
+                  <button class="link-btn" data-lightbox="assets/diagrams/vessel-workflow.svg" data-type="img" data-cap="Workflow illustration">Workflow diagram ⤢</button>
+                </div>
+              </div>
+              <div class="confid"><strong>Confidentiality:</strong> vessel names/IMOs in the sample are fictional — the real list would reveal the operation's active shipments. Only public tracking data is used, and nothing is fabricated.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 4: Shipping RPA ===== -->
+      <article class="project card reveal" data-cats="browser rpa excel">
+        <div class="thumb">
+          <div data-lightbox="assets/diagrams/shipping-rpa-workflow.svg" data-type="img" data-cap="Production Shipping RPA — workflow illustration"><img src="assets/diagrams/shipping-rpa-workflow.svg" alt="Shipping RPA workflow diagram" loading="lazy"></div>
+          <div class="vlabel illus"><span class="k">Workflow illustration</span> — process diagram, not a screenshot</div>
+        </div>
+        <div class="body">
+          <h3>Shipping Data-Entry RPA</h3>
+          <p class="role">Excel ⇄ web portal · dual-engine · verification</p>
+          <p class="sum">Feeds shipment data (GD / LC numbers, bookings) from Excel into an online billing portal with Selenium, verifies each field, and writes a status back to Excel. Packaged as a distributable Windows tool.</p>
+          <div class="tags">
+            <span class="tag-chip">Python</span><span class="tag-chip">Selenium</span><span class="tag-chip">Excel COM</span>
+            <span class="tag-chip">openpyxl</span><span class="tag-chip">Tkinter</span>
+          </div>
+          <div class="proj-actions">
+            <button class="link-btn toggle-detail" data-target="d4">View case study ▼</button>
+            <button class="link-btn" data-lightbox="assets/screenshots/shipping-rpa-excel-sample.html" data-type="iframe" data-cap="Excel feed sheet with status write-back — sanitized sample (dummy data)">Sample output ⤢</button>
+          </div>
+          <div class="detail" id="d4">
+            <div class="detail-inner">
+              <div class="block"><h4>Business problem</h4><p>Shipment fields — GD numbers, LC numbers, bookings, delivery-order dates and charges — were typed into the billing portal by hand, record after record.</p></div>
+              <div class="block"><h4>What I built</h4><p>A family of RPA tools (a distributable package plus a Tkinter desktop version) that read pending rows from Excel and enter them into the portal, with read-back verification and safe status write-back.</p></div>
+              <div class="block"><h4>How it works</h4>
+                <div class="diagram-wrap" data-lightbox="assets/diagrams/shipping-rpa-workflow.svg" data-type="img" data-cap="Shipping RPA — workflow illustration"><img src="assets/diagrams/shipping-rpa-workflow.svg" alt="Shipping RPA workflow" loading="lazy"></div>
+                <div class="vlabel illus"><span class="k">Workflow illustration</span></div>
+              </div>
+              <div class="block"><h4>Key features</h4>
+                <ul class="feat">
+                  <li>Dual-engine Excel layer: live Excel (COM), falling back to openpyxl when Excel is closed</li>
+                  <li>Reads by column name, so adding/moving columns does not break it</li>
+                  <li>Field verification — a record is saved only if the value reads back correctly</li>
+                  <li>Timestamped Excel backups before writing; unambiguous date formatting</li>
+                  <li>Desktop GUI (Tkinter) plus dry-run and self-check modes</li>
+                </ul>
+              </div>
+              <div class="block"><h4>Representative source <span style="font-weight:400;color:var(--muted);font-size:.8rem">(sanitized excerpt)</span></h4>
+                <p class="code-cap">Dual-engine workbook connect <span class="src">from automation_core.py</span></p>
+<pre class="code">def connect(self):
+    <span class="c"># Attach to live Excel (COM); fall back to openpyxl when Excel is closed.</span>
+    try:
+        import win32com.client, pythoncom
+        pythoncom.CoInitialize()
+        try:    self.app = win32com.client.GetActiveObject("Excel.Application")
+        except: self.app = win32com.client.Dispatch("Excel.Application")
+        target = os.path.normpath(self.file_path).lower()
+        self.wb = next((w for w in self.app.Workbooks
+                        if os.path.normpath(w.FullName).lower() == target), None)
+        self.wb = self.wb or self.app.Workbooks.Open(self.file_path)
+        self.engine = "com"; return True
+    except Exception as e:
+        logger.warning(f"COM unavailable: {e}; falling back to openpyxl")
+    self.wb = openpyxl.load_workbook(self.file_path, data_only=False)
+    self.engine = "openpyxl"; return True</pre>
+              </div>
+              <div class="block"><h4>Module structure <span style="font-weight:400;color:var(--muted);font-size:.8rem">(real files)</span></h4>
+<pre class="mtree"><span class="d">automation_core.py</span>     <span class="n">ExcelManager (dual engine) + BrowserManager</span>
+<span class="d">gd_lc_feeding.py</span>       <span class="n">feed routine / business rules</span>
+<span class="d">create_sample_excel.py</span> <span class="n">generates a styled template</span>
+<span class="d">config.py</span>              <span class="n">paths, sheet + column names</span>
+<span class="n">(desktop variant adds a Tkinter GUI, dry-run and self-check)</span></pre>
+              </div>
+              <div class="block"><h4>Technologies</h4><div class="tags"><span class="tag-chip">Python</span><span class="tag-chip">Selenium 4</span><span class="tag-chip">Firefox</span><span class="tag-chip">pywin32 (COM)</span><span class="tag-chip">openpyxl</span><span class="tag-chip">Tkinter</span><span class="tag-chip">webdriver-manager</span></div></div>
+              <div class="block"><h4>Result</h4><p>Automates the previously manual data-entry workflow into a supervised batch run, with verification and status tracking in the same Excel file the team already uses.</p></div>
+              <div class="block"><h4>Visual evidence</h4>
+                <div class="evidence">
+                  <button class="link-btn" data-lightbox="assets/screenshots/shipping-rpa-excel-sample.html" data-type="iframe" data-cap="Excel feed sheet with status write-back — sanitized sample (dummy data)">Excel feed sample ⤢</button>
+                  <button class="link-btn" data-lightbox="assets/diagrams/shipping-rpa-workflow.svg" data-type="img" data-cap="Workflow illustration">Workflow diagram ⤢</button>
+                </div>
+              </div>
+              <div class="confid"><strong>Confidentiality:</strong> portal URL and login credentials are never included. The Excel sample uses dummy importer names and reference numbers.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 5: DO Monitor ===== -->
+      <article class="project card reveal" data-cats="browser scraping reporting email">
+        <div class="thumb">
+          <div data-lightbox="assets/diagrams/do-monitor-workflow.svg" data-type="img" data-cap="Delivery Order Auto-Monitor — workflow illustration"><img src="assets/diagrams/do-monitor-workflow.svg" alt="Delivery order monitor workflow diagram" loading="lazy"></div>
+          <div class="vlabel illus"><span class="k">Workflow illustration</span> — process diagram, not a screenshot</div>
+        </div>
+        <div class="body">
+          <h3>Delivery Order Auto-Monitor</h3>
+          <p class="role">Browser monitoring · alerts · auto-download</p>
+          <p class="sum">Watches a port portal's Delivery-Order list, detects new orders by number, and downloads the PDF, updates a live dashboard, and emails an alert with the document attached.</p>
+          <div class="tags">
+            <span class="tag-chip">Python</span><span class="tag-chip">Selenium</span><span class="tag-chip">http.server</span>
+            <span class="tag-chip">SMTP</span><span class="tag-chip">JSON store</span>
+          </div>
+          <div class="proj-actions">
+            <button class="link-btn toggle-detail" data-target="d5">View case study ▼</button>
+            <button class="link-btn" data-lightbox="assets/screenshots/do-monitor-dashboard-sample.html" data-type="iframe" data-cap="Live monitor dashboard — sanitized sample (dummy data)">Sample output ⤢</button>
+          </div>
+          <div class="detail" id="d5">
+            <div class="detail-inner">
+              <div class="block"><h4>Business problem</h4><p>New Delivery Orders appear on the portal and must be noticed and downloaded quickly; staff kept refreshing the list by hand.</p></div>
+              <div class="block"><h4>What I built</h4><p>A continuous monitor that establishes a baseline of existing orders, then acts only on genuinely new DOs — alert, download and dashboard update.</p></div>
+              <div class="block"><h4>How it works</h4>
+                <div class="diagram-wrap" data-lightbox="assets/diagrams/do-monitor-workflow.svg" data-type="img" data-cap="DO Monitor — workflow illustration"><img src="assets/diagrams/do-monitor-workflow.svg" alt="DO monitor workflow" loading="lazy"></div>
+                <div class="vlabel illus"><span class="k">Workflow illustration</span></div>
+              </div>
+              <div class="block"><h4>Key features</h4>
+                <ul class="feat">
+                  <li>New-order detection by DO number; the first cycle only builds a baseline, so old orders never re-alert</li>
+                  <li>Automatic PDF download into a dated folder</li>
+                  <li>Email alert with the DO PDF attached</li>
+                  <li>Local dashboard with an "open in folder" action per order</li>
+                  <li>On-screen and audible new-order notification</li>
+                </ul>
+              </div>
+              <div class="block"><h4>Representative source <span style="font-weight:400;color:var(--muted);font-size:.8rem">(sanitized excerpt)</span></h4>
+                <p class="code-cap">Baseline + new-order detection <span class="src">from do_monitor.py</span></p>
+<pre class="code">seen  = set(store.get("seen", []))
+first = (len(seen) == 0) and SEED_FIRST_CYCLE   <span class="c"># first run = baseline only</span>
+
+<span class="c"># rows read from pages 1-2 of the DO list this cycle</span>
+new_rows = [r for r in candidates if row_key(r) and row_key(r) not in seen]
+
+if first:
+    for r in candidates:                 <span class="c"># baseline: record, do not alert/download</span>
+        store_upsert(r, is_new=False, fire_event=False)
+else:
+    for r in new_rows:                    <span class="c"># genuinely new -> toast + bell + email + download</span>
+        store_upsert(r, is_new=True, fire_event=True)
+
+for r in candidates:                      <span class="c"># mark everything seen for next cycle</span>
+    seen.add(row_key(r))</pre>
+              </div>
+              <div class="block"><h4>Module structure <span style="font-weight:400;color:var(--muted);font-size:.8rem">(real files)</span></h4>
+<pre class="mtree"><span class="d">do_monitor.py</span>    <span class="n">Selenium monitor + dashboard server + mailer</span>
+<span class="d">do_dashboard.html</span> <span class="n">live view with per-order actions</span>
+<span class="d">_do_store.json</span>    <span class="n">seen DO numbers + dashboard rows + events</span>
+<span class="n">(PCS login + email settings kept in external files, excluded)</span></pre>
+              </div>
+              <div class="block"><h4>Technologies</h4><div class="tags"><span class="tag-chip">Python</span><span class="tag-chip">Selenium 4</span><span class="tag-chip">Firefox</span><span class="tag-chip">http.server</span><span class="tag-chip">smtplib + MIME</span></div></div>
+              <div class="block"><h4>Result</h4><p>Automates the previously manual "keep refreshing and downloading" routine into hands-off detection, download and notification.</p></div>
+              <div class="block"><h4>Visual evidence</h4>
+                <div class="evidence">
+                  <button class="link-btn" data-lightbox="assets/screenshots/do-monitor-dashboard-sample.html" data-type="iframe" data-cap="Live monitor dashboard — sanitized sample (dummy data)">Dashboard sample ⤢</button>
+                  <button class="link-btn" data-lightbox="assets/diagrams/do-monitor-workflow.svg" data-type="img" data-cap="Workflow illustration">Workflow diagram ⤢</button>
+                </div>
+              </div>
+              <div class="confid"><strong>Confidentiality:</strong> the portal, login and real consignee/HBL details are never shown. The dashboard sample uses dummy DO numbers and consignee names.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== PROJECT 6: Email Reminder ===== -->
+      <article class="project card reveal" data-cats="email excel">
+        <div class="thumb">
+          <div data-lightbox="assets/diagrams/email-reminder-workflow.svg" data-type="img" data-cap="Client Reminder Draft Generator — workflow illustration"><img src="assets/diagrams/email-reminder-workflow.svg" alt="Email reminder generator workflow diagram" loading="lazy"></div>
+          <div class="vlabel illus"><span class="k">Workflow illustration</span> — process diagram, not a screenshot</div>
+        </div>
+        <div class="body">
+          <h3>Client Reminder Draft Generator</h3>
+          <p class="role">Gmail API · Excel-driven · human-in-the-loop</p>
+          <p class="sum">Reads a tracking spreadsheet and generates branded, per-client reminder emails (missing documents, duty due dates, unpaid duties) as Gmail drafts — reviewed by a person before sending.</p>
+          <div class="tags">
+            <span class="tag-chip">Python</span><span class="tag-chip">Gmail API</span><span class="tag-chip">OAuth</span>
+            <span class="tag-chip">openpyxl</span><span class="tag-chip">HTML email</span>
+          </div>
+          <div class="proj-actions">
+            <button class="link-btn toggle-detail" data-target="d6">View case study ▼</button>
+            <button class="link-btn" data-lightbox="assets/screenshots/email-reminder-sample.html" data-type="iframe" data-cap="Generated reminder draft — sanitized sample (dummy data)">Sample output ⤢</button>
+          </div>
+          <div class="detail" id="d6">
+            <div class="detail-inner">
+              <div class="block"><h4>Business problem</h4><p>Routine client reminders — which documents are missing, when duty is due, which duties are unpaid — were composed by hand from the tracking spreadsheet, repeatedly.</p></div>
+              <div class="block"><h4>What I built</h4><p>One reminder engine with three templates. It reads the spreadsheet by column name, decides what each client is missing, and builds a branded HTML email as a Gmail draft. It never sends automatically.</p></div>
+              <div class="block"><h4>How it works</h4>
+                <div class="diagram-wrap" data-lightbox="assets/diagrams/email-reminder-workflow.svg" data-type="img" data-cap="Reminder Draft Generator — workflow illustration"><img src="assets/diagrams/email-reminder-workflow.svg" alt="Email reminder workflow" loading="lazy"></div>
+                <div class="vlabel illus"><span class="k">Workflow illustration</span></div>
+              </div>
+              <div class="block"><h4>Key features</h4>
+                <ul class="feat">
+                  <li>Least-privilege Gmail access — compose (draft) scope only; cannot read or send mail</li>
+                  <li>Human-in-the-loop: creates drafts for review; does not auto-send</li>
+                  <li>Reads by column name with alias lists — resilient to spreadsheet changes</li>
+                  <li>Branded per-client HTML with a clear pending/received breakdown</li>
+                  <li>Dry-run mode writes HTML files without touching the mailbox</li>
+                </ul>
+              </div>
+              <div class="block"><h4>Representative source <span style="font-weight:400;color:var(--muted);font-size:.8rem">(sanitized excerpt)</span></h4>
+                <p class="code-cap">Least-privilege draft creation <span class="src">from awan_docs_req_drafts.py</span></p>
+<pre class="code"><span class="c"># Compose scope only — cannot read or send mail, only create drafts.</span>
+SCOPES = ["https://www.googleapis.com/auth/gmail.compose"]
+
+def create_gmail_draft(service, to_addr, subject, html):
+    msg = MIMEText(html, "html")
+    msg["to"] = to_addr
+    msg["subject"] = subject
+    raw = base64.urlsafe_b64encode(msg.as_bytes()).decode()
+    <span class="c"># drafts().create — a person reviews and sends; the script never sends.</span>
+    service.users().drafts().create(
+        userId="me", body={"message": {"raw": raw}}).execute()</pre>
+              </div>
+              <div class="block"><h4>Module structure <span style="font-weight:400;color:var(--muted);font-size:.8rem">(real files)</span></h4>
+<pre class="mtree"><span class="d">awan_docs_req_drafts.py</span>  <span class="n">read Excel → build HTML → Gmail draft</span>
+<span class="d">1_RUN_Draft_Emails.bat</span>   <span class="n">dry-run: writes HTML files only</span>
+<span class="d">2_SEND_to_Gmail.bat</span>      <span class="n">creates drafts (compose scope)</span>
+<span class="n">(credentials.json / token.json are OAuth secrets — excluded)</span></pre>
+              </div>
+              <div class="block"><h4>Technologies</h4><div class="tags"><span class="tag-chip">Python</span><span class="tag-chip">Gmail API</span><span class="tag-chip">google-auth</span><span class="tag-chip">openpyxl</span><span class="tag-chip">HTML/CSS email</span></div></div>
+              <div class="block"><h4>Result</h4><p>Automates the previously manual writing of routine reminders into consistent, ready-to-review drafts, while keeping a person in control of every send.</p></div>
+              <div class="block"><h4>Visual evidence</h4>
+                <div class="evidence">
+                  <button class="link-btn" data-lightbox="assets/screenshots/email-reminder-sample.html" data-type="iframe" data-cap="Generated reminder draft — sanitized sample (dummy data)">Email sample ⤢</button>
+                  <button class="link-btn" data-lightbox="assets/diagrams/email-reminder-workflow.svg" data-type="img" data-cap="Workflow illustration">Workflow diagram ⤢</button>
+                </div>
+              </div>
+              <div class="confid"><strong>Confidentiality:</strong> OAuth credentials/tokens and real client emails are never included. The sample uses a dummy client, values and contact details.</div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH STACK ================= -->
+<section class="section" id="stack">
+  <div class="container">
+    <div class="eyebrow reveal">Stack</div>
+    <h2 class="section-title reveal">Tools in the codebase</h2>
+    <p class="section-lead reveal">Only technologies actually present in the projects above.</p>
+    <div class="grid stack-grid">
+      <div class="card stack-col reveal">
+        <h3><span class="ic">🧠</span> Language &amp; core</h3>
+        <div class="tags"><span class="tag-chip">Python 3</span><span class="tag-chip">Windows batch</span><span class="tag-chip">Tkinter</span><span class="tag-chip">logging</span><span class="tag-chip">threading</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">🌐</span> Browser &amp; scraping</h3>
+        <div class="tags"><span class="tag-chip">Selenium 4</span><span class="tag-chip">Firefox / geckodriver</span><span class="tag-chip">webdriver-manager</span><span class="tag-chip">requests</span><span class="tag-chip">BeautifulSoup4</span><span class="tag-chip">lxml</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">📊</span> Excel &amp; data</h3>
+        <div class="tags"><span class="tag-chip">openpyxl</span><span class="tag-chip">pywin32 (Excel COM)</span><span class="tag-chip">xlwings</span><span class="tag-chip">pandas</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">🗃️</span> Storage &amp; state</h3>
+        <div class="tags"><span class="tag-chip">SQLite3</span><span class="tag-chip">hashlib keys</span><span class="tag-chip">JSON stores</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">🤖</span> Documents &amp; AI</h3>
+        <div class="tags"><span class="tag-chip">Google Gemini API</span><span class="tag-chip">PyMuPDF</span><span class="tag-chip">difflib</span><span class="tag-chip">print-to-PDF</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">✉️</span> Email &amp; messaging</h3>
+        <div class="tags"><span class="tag-chip">Gmail API (OAuth)</span><span class="tag-chip">smtplib</span><span class="tag-chip">imaplib</span><span class="tag-chip">MIME</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">🗂️</span> Reporting &amp; UI</h3>
+        <div class="tags"><span class="tag-chip">HTML/CSS reports</span><span class="tag-chip">http.server dashboards</span><span class="tag-chip">styled Excel</span></div>
+      </div>
+      <div class="card stack-col reveal">
+        <h3><span class="ic">🛡️</span> Reliability patterns</h3>
+        <div class="tags"><span class="tag-chip">Idempotent runs</span><span class="tag-chip">Resume-on-failure</span><span class="tag-chip">Retry windows</span><span class="tag-chip">Safe file copies</span><span class="tag-chip">Field verification</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS / WORKFLOW ================= -->
+<section class="section" id="process">
+  <div class="container">
+    <div class="eyebrow reveal">Process</div>
+    <h2 class="section-title reveal">How I build an automation</h2>
+    <p class="section-lead reveal">The method behind every system above.</p>
+    <div class="grid cap-grid">
+      <div class="cap reveal"><div class="ic">1</div><h3>Map the manual task</h3><p>Follow the real routine end to end; identify the repetitive steps and the decision points.</p></div>
+      <div class="cap reveal"><div class="ic">2</div><h3>Protect the data</h3><p>Work on copies, plan backups, and confirm nothing important can be lost.</p></div>
+      <div class="cap reveal"><div class="ic">3</div><h3>Build the core</h3><p>Implement input → process → output in Python, connecting Excel, browsers, PDFs and databases.</p></div>
+      <div class="cap reveal"><div class="ic">4</div><h3>Verify &amp; make it resumable</h3><p>Add field verification, retries and state tracking so runs are trustworthy and restartable.</p></div>
+      <div class="cap reveal"><div class="ic">5</div><h3>Make results visible</h3><p>Generate reports and dashboards so a person can see what happened and stay in control.</p></div>
+      <div class="cap reveal"><div class="ic">6</div><h3>Package for the team</h3><p>Batch launchers, credential validation and setup notes so non-technical staff can run it.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROBLEMS I SOLVE ================= -->
+<section class="section" id="problems">
+  <div class="container">
+    <div class="eyebrow reveal">Problems solved</div>
+    <h2 class="section-title reveal">Before → after</h2>
+    <div class="grid prob-grid">
+      <div class="prob reveal"><div class="b">Before · manual data entry</div><p>Typing shipment records into a portal one by one.</p><div class="a">After · supervised RPA</div><p>Excel rows entered, verified and status-tracked.</p></div>
+      <div class="prob reveal"><div class="b">Before · downloading docs by hand</div><p>Fetching each GD copy and challan individually.</p><div class="a">After · resumable downloader</div><p>Documents downloaded, foldered and tracked, with safe resume.</p></div>
+      <div class="prob reveal"><div class="b">Before · manual document checks</div><p>Comparing invoice, B/L, contract and LC field by field.</p><div class="a">After · AI cross-verification</div><p>Fields extracted and compared into a discrepancy report.</p></div>
+      <div class="prob reveal"><div class="b">Before · checking tracking sites</div><p>Looking up each vessel manually, with no history.</p><div class="a">After · scheduled tracking</div><p>Automatic scans, permanent history and a dashboard.</p></div>
+      <div class="prob reveal"><div class="b">Before · watching a portal</div><p>Refreshing the delivery-order list to catch new orders.</p><div class="a">After · real-time monitor</div><p>New orders detected, downloaded and alerted.</p></div>
+      <div class="prob reveal"><div class="b">Before · writing routine emails</div><p>Composing the same client reminders repeatedly.</p><div class="a">After · draft generator</div><p>Branded drafts prepared for one-click review &amp; send.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ADDITIONAL WORK ================= -->
+<section class="section" id="more">
+  <div class="container">
+    <div class="eyebrow reveal">Additional work</div>
+    <h2 class="section-title reveal">Other systems built</h2>
+    <p class="section-lead reveal">Further automations from the same workspace (summaries only).</p>
+    <div class="grid add-grid">
+      <div class="add reveal"><span class="cat">Browser · Scraping</span><h4>WeBOC GD Monitoring</h4><p>Multi-importer portal scraper with fuzzy client matching, pagination, voice alerts, live dashboard and email.</p></div>
+      <div class="add reveal"><span class="cat">Email · Excel</span><h4>Yahoo Sent-Mail Report</h4><p>IMAP watcher that logs every sent email into a styled Excel report, writing live whether the file is open or closed.</p></div>
+      <div class="add reveal"><span class="cat">RPA · Excel</span><h4>Cargo &amp; Booking Feeder</h4><p>Selenium booking-entry automation with strict date-format verification before each record is saved.</p></div>
+      <div class="add reveal"><span class="cat">RPA · GUI</span><h4>DO &amp; Late-Charges Feeder</h4><p>Tkinter desktop RPA with separated selectors, a dry-run verifier, a self-check and automatic Excel backups.</p></div>
+      <div class="add reveal"><span class="cat">Email · Workflow</span><h4>Duty &amp; Unpaid-Duty Reminders</h4><p>Additional reminder-draft templates (duty due dates, unpaid duties) on the same Gmail-draft engine.</p></div>
+      <div class="add reveal"><span class="cat">Excel · Reporting</span><h4>Clearance &amp; Delivery Reports</h4><p>Macro-enabled Excel workbooks and status sheets underpinning the clearance and delivery reporting.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="card contact-card reveal">
+      <div class="eyebrow" style="justify-self:center">Contact</div>
+      <h2>Have a repetitive workflow to automate?</h2>
+      <p style="color:var(--text-soft);max-width:60ch;margin:0 auto">
+        Data entry, document downloading, report building, tracking or routine emails — if it is manual and
+        repetitive, it can usually be automated reliably. Get in touch to discuss the process.
+      </p>
+      <div class="contact-row">
+        <span class="copy-field">✉️ <span id="emailText">sajjadawan663@gmail.com</span>
+          <button class="copy-btn" data-copy="sajjadawan886@gmail.com" aria-label="Copy email">Copy</button>
+        </span>
+        <a class="btn btn-primary" href="mailto:sajjadawan886@gmail.com?subject=Automation%20project%20enquiry">Email me →</a>
+      </div>
+      <p style="color:var(--muted);font-size:.82rem;margin-top:18px;margin-bottom:0">Karachi, Pakistan · Business &amp; process automation</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div>© <span id="year">2026</span> Sajjad Pervez Awan · Business Automation Engineer</div>
+    <p class="note">All visuals on this site are sanitized samples (dummy data) or labelled workflow illustrations — diagrams of the process, not screenshots of live software. Code excerpts are sanitized snippets of the real source. No client, shipment, credential or portal data appears anywhere.</p>
+  </div>
+</footer>
+
+<!-- ================= LIGHTBOX ================= -->
+<div class="lb" id="lightbox" role="dialog" aria-modal="true" aria-label="Preview">
+  <div class="lb-content">
+    <div class="lb-head">
+      <span class="cap" id="lbCap"></span>
+      <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    </div>
+    <div class="lb-body" id="lbBody"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
